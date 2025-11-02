@@ -1,0 +1,430 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tour appversion="7.1.11" start="node4" hassounds="1" apprev="21010">
+  <panorama id="node4">
+    <input height="1024" levelingpitch="0" leveltileurl="tiles/node4/cf_%c/l_%l/c_%x/tile_%y.jpg" levelbias="0.400" width="1024" leveltilesize="510" levelingroll="0" levelbiashidpi="1.000" overlap="1">
+      <level width="1024" height="1024" preload="0" predecode="0"/>
+      <level width="512" height="512" preload="0" predecode="0"/>
+      <level width="256" height="256" preload="1" predecode="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start pan="0" fov="100" tilt="0" projection="4"/>
+      <flyin pan="0" fov="170" tilt="-90" projection="9"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max scaletofit="1" pan="360" fovstereographic="330" fov="140" tilt="90" fovfisheye="360"/>
+    </view>
+    <userdata heading="0" tags="MOHAMMEDALDHURAIF" altitude="-3048.00" comment="" source="" author="" latitude="" title="Recption 01" nodeid="node4" copyright="" datetime="11/2/2025 2:02 PM" longitude="" info="" customnodeid="" description="">
+      <mapcoords y_floorplan_percent="81.8848" y="-2.30301" mapid="Plan" x_floorplan_percent="19.4728" x="0.314484"/>
+    </userdata>
+    <hotspots wordwrap="1" width="180" height="20" smoothmovement="0">
+      <label backgroundcolor="0xffffff" enabled="1" textalpha="1" borderalpha="1" height="20" backgroundalpha="1" borderradius="1" bordercolor="0x000000" wordwrap="1" width="180" background="1" textcolor="0x000000" border="1"/>
+      <polystyle bordercolor="0x0000ff" backgroundcolor="0x0000ff" handcursor="1" borderalpha="1" mode="0" backgroundalpha="0.25098"/>
+      <hotspot title="Recption 02" pan="141.251" tilt="0" url="{node12}" skinid="ht_node" target="158.43/0/100" id="Point01" description=""/>
+      <hotspot title="Kitchen" pan="77.9697" tilt="0" url="{node8}" skinid="ht_node" target="-99.4025/0/100" id="Point02" description=""/>
+      <hotspot title="Wash Room" pan="76.1397" tilt="0" url="{node7}" skinid="ht_node" target="$fwd" id="Point03" description=""/>
+      <hotspot title="Open Area 02" pan="166.364" tilt="0" url="{node10}" skinid="ht_node" target="$fwd" id="Point04" description=""/>
+      <hotspot title="Manager Office 01" pan="94.4046" tilt="0" url="{node3}" skinid="ht_node" target="$fwd" id="Point05" description=""/>
+      <hotspot title="Offiice 03" pan="119.41" tilt="0" url="{node2}" skinid="ht_node" target="$fwd" id="Point06" description=""/>
+      <hotspot title="Meeting Room" pan="141.786" tilt="0" url="{node1}" skinid="ht_node" target="$fwd" id="Point07" description=""/>
+      <hotspot title="Open Area 01" pan="152.751" tilt="0" url="{node11}" skinid="ht_node" target="$fwd" id="Point08" description=""/>
+      <hotspot title="Office 01" pan="-174.983" tilt="0" url="{node5}" skinid="ht_node" target="$fwd" id="Point09" description=""/>
+      <hotspot title="Office 02" pan="-175.419" tilt="0" url="{node6}" skinid="ht_node" target="$fwd" id="Point10" description=""/>
+      <hotspot title="MAnager Office 02" pan="-177.865" tilt="0" url="{node9}" skinid="ht_node" target="$fwd" id="Point11" description=""/>
+    </hotspots>
+    <media>
+      <sound tiltsize="10.000" level="1.000" tilt="-1.000" mode="0" startmutedmobile="0" loop="0" pan="-1.000" ambientlevel="0.000" nodechangekeep="1" field="90.000" id="_background" pansize="10.000">
+        <source url="media/Vicate - Sunchilling.mp3" mono="0"/>
+      </sound>
+    </media>
+    <transition zoomout="0" delay="none" enabled="1" blendtime="1" zoomfov="40" zoomoutpause="1" zoomspeed="2" type="crossdissolve" softedge="0" zoomafterinfov="140" zoomin="0" zoomafteroutfov="40" blendcolor="0x000000"/>
+    <animation syncanimationwithvideo="0" clipsrandom="0" useinautorotation="0" animsequence="Animation01"/>
+    <control zoomcentercursor="1" invertwheel="0" invertcontrol="1" hideabout="0" sensitivity="8" dblclickfullscreen="0" lockedkeyboard="0" contextvr="1" contextfullscreen="1" rubberband="0" speedwheel="1" lockedwheel="0" contextprojections="0" simulatemass="1" lockedmouse="0" lockedkeyboardzoom="0"/>
+  </panorama>
+  <panorama id="node12">
+    <input height="1024" levelingpitch="0" leveltileurl="tiles/node12/cf_%c/l_%l/c_%x/tile_%y.jpg" levelbias="0.400" width="1024" leveltilesize="510" levelingroll="0" levelbiashidpi="1.000" overlap="1">
+      <level width="1024" height="1024" preload="0" predecode="0"/>
+      <level width="512" height="512" preload="0" predecode="0"/>
+      <level width="256" height="256" preload="1" predecode="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start pan="0" fov="100" tilt="0" projection="4"/>
+      <flyin pan="0" fov="170" tilt="-90" projection="9"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max scaletofit="1" pan="360" fovstereographic="330" fov="140" tilt="90" fovfisheye="360"/>
+    </view>
+    <userdata heading="0" tags="MOHAMMEDALDHURAIF" altitude="-3048.00" comment="" source="" author="" latitude="" title="Recption 02" nodeid="node12" copyright="" datetime="11/2/2025 2:02 PM" longitude="" info="" customnodeid="" description="">
+      <mapcoords y_floorplan_percent="74.1699" y="-2.08603" mapid="Plan" x_floorplan_percent="31.8878" x="0.514984"/>
+    </userdata>
+    <hotspots wordwrap="1" width="180" height="20" smoothmovement="0">
+      <label backgroundcolor="0xffffff" enabled="1" textalpha="1" borderalpha="1" height="20" backgroundalpha="1" borderradius="1" bordercolor="0x000000" wordwrap="1" width="180" background="1" textcolor="0x000000" border="1"/>
+      <polystyle bordercolor="0x0000ff" backgroundcolor="0x0000ff" handcursor="1" borderalpha="1" mode="0" backgroundalpha="0.25098"/>
+      <hotspot title="Recption 01" pan="-38.7495" tilt="0" url="{node4}" skinid="ht_node" target="77.9697/0/100" id="Point01" description=""/>
+      <hotspot title="Open Area 01" pan="158.43" tilt="0" url="{node11}" skinid="ht_node" target="-168.157/0/100" id="Point02" description=""/>
+      <hotspot title="Manager Office 01" pan="78.3088" tilt="0" url="{node3}" skinid="ht_node" target="$fwd" id="Point03" description=""/>
+      <hotspot title="Offiice 03" pan="110.961" tilt="0" url="{node2}" skinid="ht_node" target="$fwd" id="Point04" description=""/>
+      <hotspot title="Meeting Room" pan="141.932" tilt="0" url="{node1}" skinid="ht_node" target="$fwd" id="Point05" description=""/>
+      <hotspot title="Open Area 02" pan="173.338" tilt="0" url="{node10}" skinid="ht_node" target="$fwd" id="Point06" description=""/>
+      <hotspot title="Office 01" pan="-154.704" tilt="0" url="{node5}" skinid="ht_node" target="$fwd" id="Point07" description=""/>
+      <hotspot title="Office 02" pan="-163.778" tilt="0" url="{node6}" skinid="ht_node" target="$fwd" id="Point08" description=""/>
+      <hotspot title="MAnager Office 02" pan="-170.979" tilt="0" url="{node9}" skinid="ht_node" target="$fwd" id="Point09" description=""/>
+    </hotspots>
+    <media>
+      <sound tiltsize="10.000" level="1.000" tilt="-1.000" mode="0" startmutedmobile="0" loop="0" pan="-1.000" ambientlevel="0.000" nodechangekeep="1" field="90.000" id="_background" pansize="10.000">
+        <source url="media/Vicate - Sunchilling.mp3" mono="0"/>
+      </sound>
+    </media>
+    <transition zoomout="0" delay="none" enabled="1" blendtime="1" zoomfov="40" zoomoutpause="1" zoomspeed="2" type="crossdissolve" softedge="0" zoomafterinfov="140" zoomin="0" zoomafteroutfov="40" blendcolor="0x000000"/>
+    <animation syncanimationwithvideo="0" clipsrandom="0" useinautorotation="0" animsequence="Animation01"/>
+    <control zoomcentercursor="1" invertwheel="0" invertcontrol="1" hideabout="0" sensitivity="8" dblclickfullscreen="0" lockedkeyboard="0" contextvr="1" contextfullscreen="1" rubberband="0" speedwheel="1" lockedwheel="0" contextprojections="0" simulatemass="1" lockedmouse="0" lockedkeyboardzoom="0"/>
+  </panorama>
+  <panorama id="node11">
+    <input height="1024" levelingpitch="0" leveltileurl="tiles/node11/cf_%c/l_%l/c_%x/tile_%y.jpg" levelbias="0.400" width="1024" leveltilesize="510" levelingroll="0" levelbiashidpi="1.000" overlap="1">
+      <level width="1024" height="1024" preload="0" predecode="0"/>
+      <level width="512" height="512" preload="0" predecode="0"/>
+      <level width="256" height="256" preload="1" predecode="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start pan="0" fov="100" tilt="0" projection="4"/>
+      <flyin pan="0" fov="170" tilt="-90" projection="9"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max scaletofit="1" pan="360" fovstereographic="330" fov="140" tilt="90" fovfisheye="360"/>
+    </view>
+    <userdata heading="0" tags="MOHAMMEDALDHURAIF" altitude="-3048.00" comment="" source="" author="" latitude="" title="Open Area 01" nodeid="node11" copyright="" datetime="11/2/2025 2:02 PM" longitude="" info="" customnodeid="" description="">
+      <mapcoords y_floorplan_percent="55.0781" y="-1.54907" mapid="Plan" x_floorplan_percent="47.7891" x="0.77179"/>
+    </userdata>
+    <hotspots wordwrap="1" width="180" height="20" smoothmovement="0">
+      <label backgroundcolor="0xffffff" enabled="1" textalpha="1" borderalpha="1" height="20" backgroundalpha="1" borderradius="1" bordercolor="0x000000" wordwrap="1" width="180" background="1" textcolor="0x000000" border="1"/>
+      <polystyle bordercolor="0x0000ff" backgroundcolor="0x0000ff" handcursor="1" borderalpha="1" mode="0" backgroundalpha="0.25098"/>
+      <hotspot title="Recption 02" pan="-21.57" tilt="0" url="{node12}" skinid="ht_node" target="-38.7495/0/100" id="Point01" description=""/>
+      <hotspot title="Open Area 02" pan="-168.157" tilt="0" url="{node10}" skinid="ht_node" target="-37.04/0/100" id="Point02" description=""/>
+      <hotspot title="Offiice 03" pan="59.2057" tilt="0" url="{node2}" skinid="ht_node" target="$fwd" id="Point03" description=""/>
+      <hotspot title="Office 01" pan="-87.513" tilt="0" url="{node5}" skinid="ht_node" target="$fwd" id="Point04" description=""/>
+      <hotspot title="Meeting Room" pan="123.516" tilt="0" url="{node1}" skinid="ht_node" target="$fwd" id="Point05" description=""/>
+      <hotspot title="Recption 01" pan="-27.2492" tilt="0" url="{node4}" skinid="ht_node" target="$fwd" id="Point06" description=""/>
+    </hotspots>
+    <media>
+      <sound tiltsize="10.000" level="1.000" tilt="-1.000" mode="0" startmutedmobile="0" loop="0" pan="-1.000" ambientlevel="0.000" nodechangekeep="1" field="90.000" id="_background" pansize="10.000">
+        <source url="media/Vicate - Sunchilling.mp3" mono="0"/>
+      </sound>
+    </media>
+    <transition zoomout="0" delay="none" enabled="1" blendtime="1" zoomfov="40" zoomoutpause="1" zoomspeed="2" type="crossdissolve" softedge="0" zoomafterinfov="140" zoomin="0" zoomafteroutfov="40" blendcolor="0x000000"/>
+    <animation syncanimationwithvideo="0" clipsrandom="0" useinautorotation="0" animsequence="Animation01"/>
+    <control zoomcentercursor="1" invertwheel="0" invertcontrol="1" hideabout="0" sensitivity="8" dblclickfullscreen="0" lockedkeyboard="0" contextvr="1" contextfullscreen="1" rubberband="0" speedwheel="1" lockedwheel="0" contextprojections="0" simulatemass="1" lockedmouse="0" lockedkeyboardzoom="0"/>
+  </panorama>
+  <panorama id="node10">
+    <input height="1024" levelingpitch="0" leveltileurl="tiles/node10/cf_%c/l_%l/c_%x/tile_%y.jpg" levelbias="0.400" width="1024" leveltilesize="510" levelingroll="0" levelbiashidpi="1.000" overlap="1">
+      <level width="1024" height="1024" preload="0" predecode="0"/>
+      <level width="512" height="512" preload="0" predecode="0"/>
+      <level width="256" height="256" preload="1" predecode="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start pan="0" fov="100" tilt="0" projection="4"/>
+      <flyin pan="0" fov="170" tilt="-90" projection="9"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max scaletofit="1" pan="360" fovstereographic="330" fov="140" tilt="90" fovfisheye="360"/>
+    </view>
+    <userdata heading="0" tags="MOHAMMEDALDHURAIF" altitude="-3048.00" comment="" source="" author="" latitude="" title="Open Area 02" nodeid="node10" copyright="" datetime="11/2/2025 2:02 PM" longitude="" info="" customnodeid="" description="">
+      <mapcoords y_floorplan_percent="38.0859" y="-1.07117" mapid="Plan" x_floorplan_percent="43.7075" x="0.705872"/>
+    </userdata>
+    <hotspots wordwrap="1" width="180" height="20" smoothmovement="0">
+      <label backgroundcolor="0xffffff" enabled="1" textalpha="1" borderalpha="1" height="20" backgroundalpha="1" borderradius="1" bordercolor="0x000000" wordwrap="1" width="180" background="1" textcolor="0x000000" border="1"/>
+      <polystyle bordercolor="0x0000ff" backgroundcolor="0x0000ff" handcursor="1" borderalpha="1" mode="0" backgroundalpha="0.25098"/>
+      <hotspot title="Open Area 01" pan="11.8433" tilt="0" url="{node11}" skinid="ht_node" target="-21.57/0/100" id="Point01" description=""/>
+      <hotspot title="Office 01" pan="-37.04" tilt="0" url="{node5}" skinid="ht_node" target="-176.192/0/100" id="Point02" description=""/>
+      <hotspot title="Office 02" pan="-81.3431" tilt="0" url="{node6}" skinid="ht_node" target="$fwd" id="Point03" description=""/>
+      <hotspot title="Recption 01" pan="-13.6364" tilt="0" url="{node4}" skinid="ht_node" target="$fwd" id="Point04" description=""/>
+      <hotspot title="Recption 02" pan="-6.66242" tilt="0" url="{node12}" skinid="ht_node" target="$fwd" id="Point05" description=""/>
+      <hotspot title="Meeting Room" pan="72.0356" tilt="0" url="{node1}" skinid="ht_node" target="$fwd" id="Point06" description=""/>
+    </hotspots>
+    <media>
+      <sound tiltsize="10.000" level="1.000" tilt="-1.000" mode="0" startmutedmobile="0" loop="0" pan="-1.000" ambientlevel="0.000" nodechangekeep="1" field="90.000" id="_background" pansize="10.000">
+        <source url="media/Vicate - Sunchilling.mp3" mono="0"/>
+      </sound>
+    </media>
+    <transition zoomout="0" delay="none" enabled="1" blendtime="1" zoomfov="40" zoomoutpause="1" zoomspeed="2" type="crossdissolve" softedge="0" zoomafterinfov="140" zoomin="0" zoomafteroutfov="40" blendcolor="0x000000"/>
+    <animation syncanimationwithvideo="0" clipsrandom="0" useinautorotation="0" animsequence="Animation01"/>
+    <control zoomcentercursor="1" invertwheel="0" invertcontrol="1" hideabout="0" sensitivity="8" dblclickfullscreen="0" lockedkeyboard="0" contextvr="1" contextfullscreen="1" rubberband="0" speedwheel="1" lockedwheel="0" contextprojections="0" simulatemass="1" lockedmouse="0" lockedkeyboardzoom="0"/>
+  </panorama>
+  <panorama id="node5">
+    <input height="1024" levelingpitch="0" leveltileurl="tiles/node5/cf_%c/l_%l/c_%x/tile_%y.jpg" levelbias="0.400" width="1024" leveltilesize="510" levelingroll="0" levelbiashidpi="1.000" overlap="1">
+      <level width="1024" height="1024" preload="0" predecode="0"/>
+      <level width="512" height="512" preload="0" predecode="0"/>
+      <level width="256" height="256" preload="1" predecode="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start pan="0" fov="100" tilt="0" projection="4"/>
+      <flyin pan="0" fov="170" tilt="-90" projection="9"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max scaletofit="1" pan="360" fovstereographic="330" fov="140" tilt="90" fovfisheye="360"/>
+    </view>
+    <userdata heading="0" tags="MOHAMMEDALDHURAIF" altitude="-3048.00" comment="" source="" author="" latitude="" title="Office 01" nodeid="node5" copyright="" datetime="11/2/2025 2:02 PM" longitude="" info="" customnodeid="" description="">
+      <mapcoords y_floorplan_percent="54.6387" y="-1.53671" mapid="Plan" x_floorplan_percent="18.6224" x="0.300751"/>
+    </userdata>
+    <hotspots wordwrap="1" width="180" height="20" smoothmovement="0">
+      <label backgroundcolor="0xffffff" enabled="1" textalpha="1" borderalpha="1" height="20" backgroundalpha="1" borderradius="1" bordercolor="0x000000" wordwrap="1" width="180" background="1" textcolor="0x000000" border="1"/>
+      <polystyle bordercolor="0x0000ff" backgroundcolor="0x0000ff" handcursor="1" borderalpha="1" mode="0" backgroundalpha="0.25098"/>
+      <hotspot title="Open Area 02" pan="142.96" tilt="0" url="{node10}" skinid="ht_node" target="11.8433/0/100" id="Point01" description=""/>
+      <hotspot title="Office 02" pan="-176.192" tilt="0" url="{node6}" skinid="ht_node" target="83.0202/0/100" id="Point02" description=""/>
+      <hotspot title="Open Area 01" pan="92.487" tilt="0" url="{node11}" skinid="ht_node" target="$fwd" id="Point03" description=""/>
+      <hotspot title="Recption 02" pan="25.2958" tilt="0" url="{node12}" skinid="ht_node" target="$fwd" id="Point04" description=""/>
+      <hotspot title="Recption 01" pan="5.0167" tilt="0" url="{node4}" skinid="ht_node" target="$fwd" id="Point05" description=""/>
+    </hotspots>
+    <media>
+      <sound tiltsize="10.000" level="1.000" tilt="-1.000" mode="0" startmutedmobile="0" loop="0" pan="-1.000" ambientlevel="0.000" nodechangekeep="1" field="90.000" id="_background" pansize="10.000">
+        <source url="media/Vicate - Sunchilling.mp3" mono="0"/>
+      </sound>
+    </media>
+    <transition zoomout="0" delay="none" enabled="1" blendtime="1" zoomfov="40" zoomoutpause="1" zoomspeed="2" type="crossdissolve" softedge="0" zoomafterinfov="140" zoomin="0" zoomafteroutfov="40" blendcolor="0x000000"/>
+    <animation syncanimationwithvideo="0" clipsrandom="0" useinautorotation="0" animsequence="Animation01"/>
+    <control zoomcentercursor="1" invertwheel="0" invertcontrol="1" hideabout="0" sensitivity="8" dblclickfullscreen="0" lockedkeyboard="0" contextvr="1" contextfullscreen="1" rubberband="0" speedwheel="1" lockedwheel="0" contextprojections="0" simulatemass="1" lockedmouse="0" lockedkeyboardzoom="0"/>
+  </panorama>
+  <panorama id="node6">
+    <input height="1024" levelingpitch="0" leveltileurl="tiles/node6/cf_%c/l_%l/c_%x/tile_%y.jpg" levelbias="0.400" width="1024" leveltilesize="510" levelingroll="0" levelbiashidpi="1.000" overlap="1">
+      <level width="1024" height="1024" preload="0" predecode="0"/>
+      <level width="512" height="512" preload="0" predecode="0"/>
+      <level width="256" height="256" preload="1" predecode="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start pan="0" fov="100" tilt="0" projection="4"/>
+      <flyin pan="0" fov="170" tilt="-90" projection="9"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max scaletofit="1" pan="360" fovstereographic="330" fov="140" tilt="90" fovfisheye="360"/>
+    </view>
+    <userdata heading="0" tags="MOHAMMEDALDHURAIF" altitude="-3048.00" comment="" source="" author="" latitude="" title="Office 02" nodeid="node6" copyright="" datetime="11/2/2025 2:02 PM" longitude="" info="" customnodeid="" description="">
+      <mapcoords y_floorplan_percent="39.2578" y="-1.10413" mapid="Plan" x_floorplan_percent="18.7075" x="0.302124"/>
+    </userdata>
+    <hotspots wordwrap="1" width="180" height="20" smoothmovement="0">
+      <label backgroundcolor="0xffffff" enabled="1" textalpha="1" borderalpha="1" height="20" backgroundalpha="1" borderradius="1" bordercolor="0x000000" wordwrap="1" width="180" background="1" textcolor="0x000000" border="1"/>
+      <polystyle bordercolor="0x0000ff" backgroundcolor="0x0000ff" handcursor="1" borderalpha="1" mode="0" backgroundalpha="0.25098"/>
+      <hotspot title="Office 01" pan="3.80811" tilt="0" url="{node5}" skinid="ht_node" target="142.96/0/100" id="Point01" description=""/>
+      <hotspot title="Meeting Room" pan="83.0202" tilt="0" url="{node1}" skinid="ht_node" target="3.31437/0/100" id="Point02" description=""/>
+      <hotspot title="Open Area 02" pan="98.6569" tilt="0" url="{node10}" skinid="ht_node" target="$fwd" id="Point03" description=""/>
+      <hotspot title="MAnager Office 02" pan="177.47" tilt="0" url="{node9}" skinid="ht_node" target="$fwd" id="Point04" description=""/>
+      <hotspot title="Recption 02" pan="16.2215" tilt="0" url="{node12}" skinid="ht_node" target="$fwd" id="Point05" description=""/>
+      <hotspot title="Recption 01" pan="4.58066" tilt="0" url="{node4}" skinid="ht_node" target="$fwd" id="Point06" description=""/>
+    </hotspots>
+    <media>
+      <sound tiltsize="10.000" level="1.000" tilt="-1.000" mode="0" startmutedmobile="0" loop="0" pan="-1.000" ambientlevel="0.000" nodechangekeep="1" field="90.000" id="_background" pansize="10.000">
+        <source url="media/Vicate - Sunchilling.mp3" mono="0"/>
+      </sound>
+    </media>
+    <transition zoomout="0" delay="none" enabled="1" blendtime="1" zoomfov="40" zoomoutpause="1" zoomspeed="2" type="crossdissolve" softedge="0" zoomafterinfov="140" zoomin="0" zoomafteroutfov="40" blendcolor="0x000000"/>
+    <animation syncanimationwithvideo="0" clipsrandom="0" useinautorotation="0" animsequence="Animation01"/>
+    <control zoomcentercursor="1" invertwheel="0" invertcontrol="1" hideabout="0" sensitivity="8" dblclickfullscreen="0" lockedkeyboard="0" contextvr="1" contextfullscreen="1" rubberband="0" speedwheel="1" lockedwheel="0" contextprojections="0" simulatemass="1" lockedmouse="0" lockedkeyboardzoom="0"/>
+  </panorama>
+  <panorama id="node1">
+    <input height="1024" levelingpitch="0" leveltileurl="tiles/node1/cf_%c/l_%l/c_%x/tile_%y.jpg" levelbias="0.400" width="1024" leveltilesize="510" levelingroll="0" levelbiashidpi="1.000" overlap="1">
+      <level width="1024" height="1024" preload="0" predecode="0"/>
+      <level width="512" height="512" preload="0" predecode="0"/>
+      <level width="256" height="256" preload="1" predecode="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start pan="0" fov="100" tilt="0" projection="4"/>
+      <flyin pan="0" fov="170" tilt="-90" projection="9"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max scaletofit="1" pan="360" fovstereographic="330" fov="140" tilt="90" fovfisheye="360"/>
+    </view>
+    <userdata heading="0" tags="MOHAMMEDALDHURAIF" altitude="-3048.00" comment="" source="" author="" latitude="" title="Meeting Room" nodeid="node1" copyright="" datetime="11/2/2025 2:02 PM" longitude="" info="" customnodeid="" description="">
+      <mapcoords y_floorplan_percent="45.7031" y="-1.2854" mapid="Plan" x_floorplan_percent="76.6156" x="1.23734"/>
+    </userdata>
+    <hotspots wordwrap="1" width="180" height="20" smoothmovement="0">
+      <label backgroundcolor="0xffffff" enabled="1" textalpha="1" borderalpha="1" height="20" backgroundalpha="1" borderradius="1" bordercolor="0x000000" wordwrap="1" width="180" background="1" textcolor="0x000000" border="1"/>
+      <polystyle bordercolor="0x0000ff" backgroundcolor="0x0000ff" handcursor="1" borderalpha="1" mode="0" backgroundalpha="0.25098"/>
+      <hotspot title="Office 02" pan="-96.9798" tilt="0" url="{node6}" skinid="ht_node" target="3.80811/0/100" id="Point01" description=""/>
+      <hotspot title="Offiice 03" pan="3.31437" tilt="0" url="{node2}" skinid="ht_node" target="8.38871/0/100" id="Point02" description=""/>
+      <hotspot title="Open Area 01" pan="-56.484" tilt="0" url="{node11}" skinid="ht_node" target="$fwd" id="Point03" description=""/>
+      <hotspot title="Recption 02" pan="-38.0677" tilt="0" url="{node12}" skinid="ht_node" target="$fwd" id="Point04" description=""/>
+      <hotspot title="Recption 01" pan="-38.2143" tilt="0" url="{node4}" skinid="ht_node" target="$fwd" id="Point05" description=""/>
+      <hotspot title="Open Area 02" pan="-107.964" tilt="0" url="{node10}" skinid="ht_node" target="$fwd" id="Point06" description=""/>
+      <hotspot title="MAnager Office 02" pan="-129.032" tilt="0" url="{node9}" skinid="ht_node" target="$fwd" id="Point07" description=""/>
+    </hotspots>
+    <media>
+      <sound tiltsize="10.000" level="1.000" tilt="-1.000" mode="0" startmutedmobile="0" loop="0" pan="-1.000" ambientlevel="0.000" nodechangekeep="1" field="90.000" id="_background" pansize="10.000">
+        <source url="media/Vicate - Sunchilling.mp3" mono="0"/>
+      </sound>
+    </media>
+    <transition zoomout="0" delay="none" enabled="1" blendtime="1" zoomfov="40" zoomoutpause="1" zoomspeed="2" type="crossdissolve" softedge="0" zoomafterinfov="140" zoomin="0" zoomafteroutfov="40" blendcolor="0x000000"/>
+    <animation syncanimationwithvideo="0" clipsrandom="0" useinautorotation="0" animsequence="Animation01"/>
+    <control zoomcentercursor="1" invertwheel="0" invertcontrol="1" hideabout="0" sensitivity="8" dblclickfullscreen="0" lockedkeyboard="0" contextvr="1" contextfullscreen="1" rubberband="0" speedwheel="1" lockedwheel="0" contextprojections="0" simulatemass="1" lockedmouse="0" lockedkeyboardzoom="0"/>
+  </panorama>
+  <panorama id="node2">
+    <input height="1024" levelingpitch="0" leveltileurl="tiles/node2/cf_%c/l_%l/c_%x/tile_%y.jpg" levelbias="0.400" width="1024" leveltilesize="510" levelingroll="0" levelbiashidpi="1.000" overlap="1">
+      <level width="1024" height="1024" preload="0" predecode="0"/>
+      <level width="512" height="512" preload="0" predecode="0"/>
+      <level width="256" height="256" preload="1" predecode="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start pan="0" fov="100" tilt="0" projection="4"/>
+      <flyin pan="0" fov="170" tilt="-90" projection="9"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max scaletofit="1" pan="360" fovstereographic="330" fov="140" tilt="90" fovfisheye="360"/>
+    </view>
+    <userdata heading="0" tags="MOHAMMEDALDHURAIF" altitude="-3048.00" comment="" source="" author="" latitude="" title="Offiice 03" nodeid="node2" copyright="" datetime="11/2/2025 2:02 PM" longitude="" info="" customnodeid="" description="">
+      <mapcoords y_floorplan_percent="66.4063" y="-1.86768" mapid="Plan" x_floorplan_percent="76.1905" x="1.23047"/>
+    </userdata>
+    <hotspots wordwrap="1" width="180" height="20" smoothmovement="0">
+      <label backgroundcolor="0xffffff" enabled="1" textalpha="1" borderalpha="1" height="20" backgroundalpha="1" borderradius="1" bordercolor="0x000000" wordwrap="1" width="180" background="1" textcolor="0x000000" border="1"/>
+      <polystyle bordercolor="0x0000ff" backgroundcolor="0x0000ff" handcursor="1" borderalpha="1" mode="0" backgroundalpha="0.25098"/>
+      <hotspot title="Meeting Room" pan="-176.686" tilt="0" url="{node1}" skinid="ht_node" target="-96.9798/0/100" id="Point01" description=""/>
+      <hotspot title="Manager Office 01" pan="8.38871" tilt="0" url="{node3}" skinid="ht_node" target="-149.915/0/100" id="Point02" description=""/>
+      <hotspot title="Open Area 01" pan="-120.794" tilt="0" url="{node11}" skinid="ht_node" target="$fwd" id="Point03" description=""/>
+      <hotspot title="Recption 02" pan="-69.0387" tilt="0" url="{node12}" skinid="ht_node" target="$fwd" id="Point04" description=""/>
+      <hotspot title="Recption 01" pan="-60.59" tilt="0" url="{node4}" skinid="ht_node" target="$fwd" id="Point05" description=""/>
+    </hotspots>
+    <media>
+      <sound tiltsize="10.000" level="1.000" tilt="-1.000" mode="0" startmutedmobile="0" loop="0" pan="-1.000" ambientlevel="0.000" nodechangekeep="1" field="90.000" id="_background" pansize="10.000">
+        <source url="media/Vicate - Sunchilling.mp3" mono="0"/>
+      </sound>
+    </media>
+    <transition zoomout="0" delay="none" enabled="1" blendtime="1" zoomfov="40" zoomoutpause="1" zoomspeed="2" type="crossdissolve" softedge="0" zoomafterinfov="140" zoomin="0" zoomafteroutfov="40" blendcolor="0x000000"/>
+    <animation syncanimationwithvideo="0" clipsrandom="0" useinautorotation="0" animsequence="Animation01"/>
+    <control zoomcentercursor="1" invertwheel="0" invertcontrol="1" hideabout="0" sensitivity="8" dblclickfullscreen="0" lockedkeyboard="0" contextvr="1" contextfullscreen="1" rubberband="0" speedwheel="1" lockedwheel="0" contextprojections="0" simulatemass="1" lockedmouse="0" lockedkeyboardzoom="0"/>
+  </panorama>
+  <panorama id="node3">
+    <input height="1024" levelingpitch="0" leveltileurl="tiles/node3/cf_%c/l_%l/c_%x/tile_%y.jpg" levelbias="0.400" width="1024" leveltilesize="510" levelingroll="0" levelbiashidpi="1.000" overlap="1">
+      <level width="1024" height="1024" preload="0" predecode="0"/>
+      <level width="512" height="512" preload="0" predecode="0"/>
+      <level width="256" height="256" preload="1" predecode="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start pan="0" fov="100" tilt="0" projection="4"/>
+      <flyin pan="0" fov="170" tilt="-90" projection="9"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max scaletofit="1" pan="360" fovstereographic="330" fov="140" tilt="90" fovfisheye="360"/>
+    </view>
+    <userdata heading="0" tags="MOHAMMEDALDHURAIF" altitude="-3048.00" comment="" source="" author="" latitude="" title="Manager Office 01" nodeid="node3" copyright="" datetime="11/2/2025 2:02 PM" longitude="" info="" customnodeid="" description="">
+      <mapcoords y_floorplan_percent="81.6406" y="-2.29614" mapid="Plan" x_floorplan_percent="78.2313" x="1.26343"/>
+    </userdata>
+    <hotspots wordwrap="1" width="180" height="20" smoothmovement="0">
+      <label backgroundcolor="0xffffff" enabled="1" textalpha="1" borderalpha="1" height="20" backgroundalpha="1" borderradius="1" bordercolor="0x000000" wordwrap="1" width="180" background="1" textcolor="0x000000" border="1"/>
+      <polystyle bordercolor="0x0000ff" backgroundcolor="0x0000ff" handcursor="1" borderalpha="1" mode="0" backgroundalpha="0.25098"/>
+      <hotspot title="Offiice 03" pan="-171.611" tilt="0" url="{node2}" skinid="ht_node" target="-176.686/0/100" id="Point01" description=""/>
+      <hotspot title="MAnager Office 02" pan="-149.915" tilt="0" url="{node9}" skinid="ht_node" target="9.51622/0/100" id="Point02" description=""/>
+      <hotspot title="Kitchen" pan="-72.6708" tilt="0" url="{node8}" skinid="ht_node" target="$fwd" id="Point03" description=""/>
+      <hotspot title="Recption 02" pan="-101.691" tilt="0" url="{node12}" skinid="ht_node" target="$fwd" id="Point04" description=""/>
+      <hotspot title="Recption 01" pan="-85.5954" tilt="0" url="{node4}" skinid="ht_node" target="$fwd" id="Point05" description=""/>
+    </hotspots>
+    <media>
+      <sound tiltsize="10.000" level="1.000" tilt="-1.000" mode="0" startmutedmobile="0" loop="0" pan="-1.000" ambientlevel="0.000" nodechangekeep="1" field="90.000" id="_background" pansize="10.000">
+        <source url="media/Vicate - Sunchilling.mp3" mono="0"/>
+      </sound>
+    </media>
+    <transition zoomout="0" delay="none" enabled="1" blendtime="1" zoomfov="40" zoomoutpause="1" zoomspeed="2" type="crossdissolve" softedge="0" zoomafterinfov="140" zoomin="0" zoomafteroutfov="40" blendcolor="0x000000"/>
+    <animation syncanimationwithvideo="0" clipsrandom="0" useinautorotation="0" animsequence="Animation01"/>
+    <control zoomcentercursor="1" invertwheel="0" invertcontrol="1" hideabout="0" sensitivity="8" dblclickfullscreen="0" lockedkeyboard="0" contextvr="1" contextfullscreen="1" rubberband="0" speedwheel="1" lockedwheel="0" contextprojections="0" simulatemass="1" lockedmouse="0" lockedkeyboardzoom="0"/>
+  </panorama>
+  <panorama id="node9">
+    <input height="1024" levelingpitch="0" leveltileurl="tiles/node9/cf_%c/l_%l/c_%x/tile_%y.jpg" levelbias="0.400" width="1024" leveltilesize="510" levelingroll="0" levelbiashidpi="1.000" overlap="1">
+      <level width="1024" height="1024" preload="0" predecode="0"/>
+      <level width="512" height="512" preload="0" predecode="0"/>
+      <level width="256" height="256" preload="1" predecode="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start pan="0" fov="100" tilt="0" projection="4"/>
+      <flyin pan="0" fov="170" tilt="-90" projection="9"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max scaletofit="1" pan="360" fovstereographic="330" fov="140" tilt="90" fovfisheye="360"/>
+    </view>
+    <userdata heading="0" tags="MOHAMMEDALDHURAIF" altitude="-3048.00" comment="" source="" author="" latitude="" title="MAnager Office 02" nodeid="node9" copyright="" datetime="11/2/2025 2:02 PM" longitude="" info="" customnodeid="" description="">
+      <mapcoords y_floorplan_percent="17.041" y="-0.479279" mapid="Plan" x_floorplan_percent="23.1293" x="0.373535"/>
+    </userdata>
+    <hotspots wordwrap="1" width="180" height="20" smoothmovement="0">
+      <label backgroundcolor="0xffffff" enabled="1" textalpha="1" borderalpha="1" height="20" backgroundalpha="1" borderradius="1" bordercolor="0x000000" wordwrap="1" width="180" background="1" textcolor="0x000000" border="1"/>
+      <polystyle bordercolor="0x0000ff" backgroundcolor="0x0000ff" handcursor="1" borderalpha="1" mode="0" backgroundalpha="0.25098"/>
+      <hotspot title="Manager Office 01" pan="30.0854" tilt="0" url="{node3}" skinid="ht_node" target="-171.611/0/100" id="Point01" description=""/>
+      <hotspot title="Wash Room" pan="9.51622" tilt="0" url="{node7}" skinid="ht_node" target="80.5975/0/100" id="Point02" description=""/>
+      <hotspot title="Office 02" pan="-2.5298" tilt="0" url="{node6}" skinid="ht_node" target="$fwd" id="Point03" description=""/>
+      <hotspot title="Recption 02" pan="9.02102" tilt="0" url="{node12}" skinid="ht_node" target="$fwd" id="Point04" description=""/>
+      <hotspot title="Recption 01" pan="2.13544" tilt="0" url="{node4}" skinid="ht_node" target="$fwd" id="Point05" description=""/>
+      <hotspot title="Meeting Room" pan="50.9682" tilt="0" url="{node1}" skinid="ht_node" target="$fwd" id="Point06" description=""/>
+    </hotspots>
+    <media>
+      <sound tiltsize="10.000" level="1.000" tilt="-1.000" mode="0" startmutedmobile="0" loop="0" pan="-1.000" ambientlevel="0.000" nodechangekeep="1" field="90.000" id="_background" pansize="10.000">
+        <source url="media/Vicate - Sunchilling.mp3" mono="0"/>
+      </sound>
+    </media>
+    <transition zoomout="0" delay="none" enabled="1" blendtime="1" zoomfov="40" zoomoutpause="1" zoomspeed="2" type="crossdissolve" softedge="0" zoomafterinfov="140" zoomin="0" zoomafteroutfov="40" blendcolor="0x000000"/>
+    <animation syncanimationwithvideo="0" clipsrandom="0" useinautorotation="0" animsequence="Animation01"/>
+    <control zoomcentercursor="1" invertwheel="0" invertcontrol="1" hideabout="0" sensitivity="8" dblclickfullscreen="0" lockedkeyboard="0" contextvr="1" contextfullscreen="1" rubberband="0" speedwheel="1" lockedwheel="0" contextprojections="0" simulatemass="1" lockedmouse="0" lockedkeyboardzoom="0"/>
+  </panorama>
+  <panorama id="node7">
+    <input height="1024" levelingpitch="0" leveltileurl="tiles/node7/cf_%c/l_%l/c_%x/tile_%y.jpg" levelbias="0.400" width="1024" leveltilesize="510" levelingroll="0" levelbiashidpi="1.000" overlap="1">
+      <level width="1024" height="1024" preload="0" predecode="0"/>
+      <level width="512" height="512" preload="0" predecode="0"/>
+      <level width="256" height="256" preload="1" predecode="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start pan="0" fov="100" tilt="0" projection="4"/>
+      <flyin pan="0" fov="170" tilt="-90" projection="9"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max scaletofit="1" pan="360" fovstereographic="330" fov="140" tilt="90" fovfisheye="360"/>
+    </view>
+    <userdata heading="0" tags="MOHAMMEDALDHURAIF" altitude="-3048.00" comment="" source="" author="" latitude="" title="Wash Room" nodeid="node7" copyright="" datetime="11/2/2025 2:02 PM" longitude="" info="" customnodeid="" description="">
+      <mapcoords y_floorplan_percent="84.668" y="-2.38129" mapid="Plan" x_floorplan_percent="34.5238" x="0.557556"/>
+    </userdata>
+    <hotspots wordwrap="1" width="180" height="20" smoothmovement="0">
+      <label backgroundcolor="0xffffff" enabled="1" textalpha="1" borderalpha="1" height="20" backgroundalpha="1" borderradius="1" bordercolor="0x000000" wordwrap="1" width="180" background="1" textcolor="0x000000" border="1"/>
+      <polystyle bordercolor="0x0000ff" backgroundcolor="0x0000ff" handcursor="1" borderalpha="1" mode="0" backgroundalpha="0.25098"/>
+      <hotspot title="MAnager Office 02" pan="-170.484" tilt="0" url="{node9}" skinid="ht_node" target="30.0854/0/100" id="Point01" description=""/>
+      <hotspot title="Kitchen" pan="80.5975" tilt="0" url="{node8}" skinid="ht_node" target="-102.03/0/100" id="Point02" description=""/>
+      <hotspot title="Recption 01" pan="-103.86" tilt="0" url="{node4}" skinid="ht_node" target="$fwd" id="Point03" description=""/>
+    </hotspots>
+    <media>
+      <sound tiltsize="10.000" level="1.000" tilt="-1.000" mode="0" startmutedmobile="0" loop="0" pan="-1.000" ambientlevel="0.000" nodechangekeep="1" field="90.000" id="_background" pansize="10.000">
+        <source url="media/Vicate - Sunchilling.mp3" mono="0"/>
+      </sound>
+    </media>
+    <transition zoomout="0" delay="none" enabled="1" blendtime="1" zoomfov="40" zoomoutpause="1" zoomspeed="2" type="crossdissolve" softedge="0" zoomafterinfov="140" zoomin="0" zoomafteroutfov="40" blendcolor="0x000000"/>
+    <animation syncanimationwithvideo="0" clipsrandom="0" useinautorotation="0" animsequence="Animation01"/>
+    <control zoomcentercursor="1" invertwheel="0" invertcontrol="1" hideabout="0" sensitivity="8" dblclickfullscreen="0" lockedkeyboard="0" contextvr="1" contextfullscreen="1" rubberband="0" speedwheel="1" lockedwheel="0" contextprojections="0" simulatemass="1" lockedmouse="0" lockedkeyboardzoom="0"/>
+  </panorama>
+  <panorama id="node8">
+    <input height="1024" levelingpitch="0" leveltileurl="tiles/node8/cf_%c/l_%l/c_%x/tile_%y.jpg" levelbias="0.400" width="1024" leveltilesize="510" levelingroll="0" levelbiashidpi="1.000" overlap="1">
+      <level width="1024" height="1024" preload="0" predecode="0"/>
+      <level width="512" height="512" preload="0" predecode="0"/>
+      <level width="256" height="256" preload="1" predecode="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view pannorth="0" fovmode="2">
+      <start pan="0" fov="100" tilt="0" projection="4"/>
+      <flyin pan="0" fov="170" tilt="-90" projection="9"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max scaletofit="1" pan="360" fovstereographic="330" fov="140" tilt="90" fovfisheye="360"/>
+    </view>
+    <userdata heading="0" tags="MOHAMMEDALDHURAIF" altitude="-3048.00" comment="" source="" author="" latitude="" title="Kitchen" nodeid="node8" copyright="" datetime="11/2/2025 2:02 PM" longitude="" info="" customnodeid="" description="">
+      <mapcoords y_floorplan_percent="86.1328" y="-2.42249" mapid="Plan" x_floorplan_percent="45.2381" x="0.730591"/>
+    </userdata>
+    <hotspots wordwrap="1" width="180" height="20" smoothmovement="0">
+      <label backgroundcolor="0xffffff" enabled="1" textalpha="1" borderalpha="1" height="20" backgroundalpha="1" borderradius="1" bordercolor="0x000000" wordwrap="1" width="180" background="1" textcolor="0x000000" border="1"/>
+      <polystyle bordercolor="0x0000ff" backgroundcolor="0x0000ff" handcursor="1" borderalpha="1" mode="0" backgroundalpha="0.25098"/>
+      <hotspot title="Wash Room" pan="-99.4025" tilt="0" url="{node7}" skinid="ht_node" target="-170.484/0/100" id="Point01" description=""/>
+      <hotspot title="Recption 01" pan="-102.03" tilt="0" url="{node4}" skinid="ht_node" target="141.251/0/100" id="Point02" description=""/>
+      <hotspot title="Manager Office 01" pan="107.329" tilt="0" url="{node3}" skinid="ht_node" target="$fwd" id="Point03" description=""/>
+    </hotspots>
+    <media>
+      <sound tiltsize="10.000" level="1.000" tilt="-1.000" mode="0" startmutedmobile="0" loop="0" pan="-1.000" ambientlevel="0.000" nodechangekeep="1" field="90.000" id="_background" pansize="10.000">
+        <source url="media/Vicate - Sunchilling.mp3" mono="0"/>
+      </sound>
+    </media>
+    <transition zoomout="0" delay="none" enabled="1" blendtime="1" zoomfov="40" zoomoutpause="1" zoomspeed="2" type="crossdissolve" softedge="0" zoomafterinfov="140" zoomin="0" zoomafteroutfov="40" blendcolor="0x000000"/>
+    <animation syncanimationwithvideo="0" clipsrandom="0" useinautorotation="0" animsequence="Animation01"/>
+    <control zoomcentercursor="1" invertwheel="0" invertcontrol="1" hideabout="0" sensitivity="8" dblclickfullscreen="0" lockedkeyboard="0" contextvr="1" contextfullscreen="1" rubberband="0" speedwheel="1" lockedwheel="0" contextprojections="0" simulatemass="1" lockedmouse="0" lockedkeyboardzoom="0"/>
+  </panorama>
+  <masternode>
+    <userdata title="Aldhuraif Office By Dome " tags="" copyright="" comment="" author="" description=""/>
+    <animationsequences>
+      <sequence title="Animation01"/>
+    </animationsequences>
+  </masternode>
+  <map floorplannorth="183.99" height="4096" crispedges="0" title="" zoomlevels="1" bgcolor="rgba(255, 255, 255, 1)" type="file" width="2352" index="0" transparent="0" tileformat="png" id="Plan"/>
+</tour>
